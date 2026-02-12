@@ -1,0 +1,6 @@
+Target/
+Test-output/
+*.log
+*.class
+.settings/
+.metadata/.DS_Store

@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="ParaBank Capstone Suite" parallel="false">
+
+    <test name="Cucumber Full Run">
+        <classes>
+            <!-- Must match your runner package name -->
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
